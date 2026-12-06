@@ -1,0 +1,11 @@
+{
+  "events": [
+    {
+      "id": "christmas-1.2",
+      "pack": "christmas-1.2.json",
+      "start": "2026-12-06",
+      "end": "2027-01-03",
+      "enabled": true
+    }
+  ]
+}
